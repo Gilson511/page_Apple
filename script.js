@@ -14,6 +14,7 @@ const SelecionarImagem = () => {
     imagemSelecionada = Number(opcaoSelecionada);
     atualizarCor();
     imagemVizualizacao.classList.add('visualizacao');
+    //teste. 
 
 
 }
